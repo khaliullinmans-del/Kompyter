@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBITA CLUB — компьютерный клуб</title>
+  <meta name="description" content="Компьютерный клуб в Орбита 3, 5/9. Прайс, залы Общий, VIP и Super VIP, бронь через WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;800&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-fx" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">ORBITA<span>CLUB</span></a>
+      <nav class="nav" id="nav">
+        <a href="#zones">Залы</a>
+        <a href="#prices">Прайс</a>
+        <a href="#booking">Бронь</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#booking" class="btn btn--small">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero__tag">КОМПЬЮТЕРНЫЙ КЛУБ</p>
+        <h1>ИГРАЙ <span class="blue">НА</span> <span class="red">МАКСИМУМЕ</span></h1>
+        <p class="hero__text">Мощные ПК, комфортные залы и честные цены. Выбери зал, время и забронируй место за минуту.</p>
+        <div class="hero__btns">
+          <a href="#booking" class="btn">Забронировать место</a>
+          <a href="#prices" class="btn btn--ghost">Смотреть прайс</a>
+        </div>
+        <div class="chips">
+          <a class="chip" href="#contacts">📍 Орбита 3, 5/9</a>
+          <a class="chip" href="tel:+77089843007">📞 +7 708 984 3007</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЗАЛЫ -->
+    <section class="section" id="zones">
+      <div class="container">
+        <h2 class="title">ВЫБЕРИ <span>ЗАЛ</span></h2>
+        <div class="zones" id="zoneCards"></div>
+      </div>
+    </section>
+
+    <!-- ПРАЙС -->
+    <section class="section" id="prices">
+      <div class="container">
+        <h2 class="title"><span class="blue">PRICE</span> <small>VS</small> <span class="red">LIST</span></h2>
+        <div class="prices" id="priceGrid"></div>
+        <p class="note">2+1 — платишь за 2 часа, играешь 3. 3+2 — платишь за 3 часа, играешь 5.</p>
+      </div>
+    </section>
+
+    <!-- БРОНЬ -->
+    <section class="section" id="booking">
+      <div class="container">
+        <h2 class="title">БРОНЬ <span>МЕСТА</span></h2>
+        <form class="booking" id="bookingForm" novalidate>
+          <div class="field">
+            <span class="label">1. Выбери зал</span>
+            <div class="zone-pick" id="zonePick"></div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label class="label" for="date">2. Дата</label>
+              <input type="date" id="date" required>
+            </div>
+            <div class="field">
+              <label class="label" for="pkg">3. Тариф</label>
+              <select id="pkg"></select>
+            </div>
+            <div class="field">
+              <label class="label" for="time">4. Время начала</label>
+              <input type="time" id="time" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="name">Твоё имя (по желанию)</label>
+            <input type="text" id="name" placeholder="Например, Али" maxlength="40">
+          </div>
+
+          <div class="summary" id="summary"></div>
+          <p class="error" id="error" role="alert"></p>
+
+          <button type="submit" class="btn btn--wa">Отправить в WhatsApp</button>
+          <p class="note">После нажатия откроется WhatsApp с готовым сообщением. Бронь подтвердит администратор.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2 class="title"><span>КОНТАКТЫ</span></h2>
+        <div class="contacts">
+          <div class="contacts__info">
+            <div class="info-card">
+              <span class="info-card__icon">📍</span>
+              <div>
+                <b>Адрес</b>
+                <p>Орбита 3, 5/9</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-card__icon">📞</span>
+              <div>
+                <b>Телефон</b>
+                <p><a href="tel:+77089843007">+7 708 984 3007</a></p>
+              </div>
+            </div>
+            <a class="btn btn--wa" href="https://wa.me/77089843007" target="_blank" rel="noopener">Написать в WhatsApp</a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Орбита+3,+5/9,+Алматы" target="_blank" rel="noopener">Открыть на карте</a>
+          </div>
+          <div class="map">
+            <iframe title="Карта" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Орбита+3,+5/9,+Алматы&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> ORBITA CLUB · Орбита 3, 5/9 · +7 708 984 3007</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
